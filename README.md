@@ -1,8 +1,8 @@
 # Deriverse
 
 ## Live Apps
-- Main app: [https://deriverse.vercel.app](https://deriverse.vercel.app)
-- Supporting app (Concept DJ Playground): [https://conceptdj.vercel.app/playground](https://conceptdj.vercel.app/playground)
+- Main app: [https://deriverse.defitriangle.xyz](https://deriverse.defitriangle.xyz)
+- Supporting app (Concept DJ Playground): [https://conceptdj.defitriangle.xyz/playground](https://conceptdj.defitriangle.xyz/playground)
 - Supporting app repo: [https://github.com/yamparalarahul27/ConceptDJ](https://github.com/yamparalarahul27/ConceptDJ)
 
 

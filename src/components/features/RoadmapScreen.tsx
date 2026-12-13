@@ -39,7 +39,7 @@ export default function RoadmapScreen() {
                 </header>
 
                 <a
-                    href="https://conceptdj.vercel.app/playground"
+                    href="https://conceptdj.defitriangle.xyz/playground"
                     target="_blank"
                     rel="noreferrer"
                     className="block px-4 py-4 overflow-hidden rounded-none border border-white/10 bg-white/5 shadow-lg mx-auto max-w-3xl md:ml-auto"
